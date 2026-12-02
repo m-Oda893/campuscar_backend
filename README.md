@@ -89,6 +89,9 @@ Le script est relançable : il supprime d'abord les anciens comptes `demo_*` et 
   <img src="docs/screenshots/publication.jpeg" width="200" />
   <img src="docs/screenshots/reservation.jpeg" width="200" />
   <img src="docs/screenshots/notifications.jpeg" width="200" />
+  <img src="docs/screenshots/signalement.jpeg" width="200" />
+  <img src="docs/screenshots/permis.jpeg" width="200" />
+  <img src="docs/screenshots/note.jpeg" width="200" />
 </p>
 
 ## Auteure
