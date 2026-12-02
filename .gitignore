@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets et config locale
+.env
+
+# Données locales
+db.sqlite3
+media/
+
+# Éditeur / système
+.vscode/
+.idea/
+.DS_Store
